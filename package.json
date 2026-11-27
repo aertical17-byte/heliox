@@ -1,0 +1,10 @@
+{
+  "name": "heliox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A browser interface study: Zen's calm, Helium's privacy posture, GX's pulse.",
+  "engines": {
+    "node": ">=20"
+  }
+}
